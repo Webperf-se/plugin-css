@@ -65,7 +65,7 @@ jobs:
 
           Following files may be touched:
             - configurations/standard.json
-        assignees: 7h3Rabbit,cockroacher,marcusosterberg
-        reviewers: 7h3Rabbit,cockroacher,marcusosterberg
+        assignees: marcusosterberg
+        reviewers: marcusosterberg
         add-paths: |
           configurations/standard.json
